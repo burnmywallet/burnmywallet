@@ -22,7 +22,7 @@
 ## بشتغل على
 
 - **Logistox** — نظام مخازن ومبيعات بـ Python وFastAPI على MySQL: 194 نقطة API، 31 جدول، 25 تقرير PDF وExcel، صلاحيات وسجل تغييرات.
-- **Stock-Movement** — النسخة الأولى من نفس النظام بلغة PHP، وفيها الجرد والإشعارات ولوحة المتابعة.
+- **Dar Analytics** — نظام إدارة معمل تحاليل بـPHP على MySQL: 34 صفحة إدارة، 8 نقاط API للإشعارات، أدوار وصلاحيات، وتقارير PDF عربية بـTFPDF.
 - **نظام الشيتات المالية** — شيتات مترابطة لشركة تصنيع: من البرايس ليست للمؤشرات، وكل رقم متطابق مع الـ ERP.
 
 ## طريقة الشغل
@@ -44,7 +44,7 @@ Software engineer. I build the systems companies run their numbers on: inventory
 ## What I'm building
 
 - **Logistox** — inventory and sales system in Python and FastAPI on MySQL: 194 API endpoints, 31 tables, 25 PDF and Excel reports, permissions and an audit log.
-- **Stock-Movement** — the first edition of the same system in PHP, with stocktaking, notifications and a dashboard.
+- **Dar Analytics** — a lab management system in PHP on MySQL: 34 admin pages, 8 notification API endpoints, roles and permissions, and Arabic PDF reports with TFPDF.
 - **Financial sheets system** — linked sheets for a manufacturer: from the price list to the KPIs, with every figure reconciled against the ERP.
 
 ## How I work
