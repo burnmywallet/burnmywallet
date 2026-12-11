@@ -2,7 +2,7 @@
 
 # Abdelrahman Khamis
 
-**Software engineer** — inventory and sales systems, financial reporting, ERP reconciliation
+**Software engineer** · inventory and sales systems, and financial reporting
 
 [Portfolio](https://burnmywallet.github.io/) · [Email](mailto:ujarangel@gmail.com) · [WhatsApp](https://wa.me/201286187173)
 
@@ -17,47 +17,45 @@
 
 ## نبذة
 
-مهندس برمجيات. أبني أنظمة الشركات اللي بتشغّل أرقامها: مخازن ومبيعات، ودورة مستندية، وتقارير مالية — بمطابقة يومية مع نظام ERP.
+مهندس برمجيات. أبني أنظمة إدارة الشركات: مخازن ومبيعات، ودورة مستندية، وتقارير مالية.
 
-## بشتغل على
+## ما أبنيه
 
 - **Logistox** — نظام مخازن ومبيعات بـ Python وFastAPI على MySQL: 194 نقطة API، 31 جدول، 25 تقرير PDF وExcel، صلاحيات وسجل تغييرات.
 - **Stock-Movement** — نظام مخازن ومستودعات بـPHP على MySQL: 28 جدول، مستودعات متعددة وتحويلات، استلام وصرف ومرتجعات، جرد وتسويات، صلاحيات وسجل تدقيق.
 - **Dar Analytics** — نظام إدارة معمل تحاليل بـPHP على MySQL: 34 صفحة إدارة، 8 نقاط API للإشعارات، أدوار وصلاحيات، وتقارير PDF عربية بـTFPDF.
-- **نظام الشيتات المالية** — شيتات مترابطة لشركة تصنيع: من البرايس ليست للمؤشرات، وكل رقم متطابق مع الـ ERP.
 
 ## طريقة الشغل
 
-- أبدأ من البيانات اللي الشركة بتشتغل عليها فعلاً، وبعدها الواجهة والتقارير.
-- الصلاحيات وسجل التغييرات جزء من التصميم، مش إضافة بعدين.
-- المطابقة مع الـ ERP شغل يومي جوه النظام.
+- أبدأ من البيانات التي تعمل عليها الشركة فعليًا، ثم أبني الواجهة والتقارير.
+- الصلاحيات وسجل التغييرات جزء من التصميم، وليست إضافة لاحقة.
+- التقارير تُستخرج من قاعدة البيانات نفسها، فلا توجد نسخ متفرقة من الرقم ذاته.
 
 ## الستاك
 
-Python · FastAPI · MySQL · PHP · JavaScript · HTML/CSS · REST APIs · PDF وExcel · Google Sheets
+Python · FastAPI · MySQL · PHP · JavaScript · HTML/CSS · REST APIs · PDF وExcel
 
 ---
 
 ## About
 
-Software engineer. I build the systems companies run their numbers on: inventory and sales, the documentary cycle, and financial reporting — reconciled against the ERP every day.
+Software engineer. I build the systems companies run on: inventory and sales, the documentary cycle, and financial reporting.
 
 ## What I'm building
 
 - **Logistox** — inventory and sales system in Python and FastAPI on MySQL: 194 API endpoints, 31 tables, 25 PDF and Excel reports, permissions and an audit log.
 - **Stock-Movement** — a warehouse and inventory system in PHP on MySQL: 28 tables, multiple warehouses and transfers, receipts, issues and returns, stocktaking and adjustments, permissions and an audit log.
 - **Dar Analytics** — a lab management system in PHP on MySQL: 34 admin pages, 8 notification API endpoints, roles and permissions, and Arabic PDF reports with TFPDF.
-- **Financial sheets system** — linked sheets for a manufacturer: from the price list to the KPIs, with every figure reconciled against the ERP.
 
 ## How I work
 
 - I start from the data the company actually uses, then the interface and the reports.
 - Permissions and audit logging are part of the design, not a later addition.
-- Reconciling with the ERP is daily work inside the system.
+- Reports come out of the database itself, so there are no separate copies of the same figure.
 
 ## Stack
 
-Python · FastAPI · MySQL · PHP · JavaScript · HTML/CSS · REST APIs · PDF and Excel · Google Sheets
+Python · FastAPI · MySQL · PHP · JavaScript · HTML/CSS · REST APIs · PDF and Excel
 
 ---
 
