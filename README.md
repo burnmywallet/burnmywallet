@@ -2,65 +2,51 @@
 
 # Abdelrahman Khamis
 
-**Software engineer** · inventory and sales systems, and financial reporting
+**مهندس برمجيات** · أبني أنظمة الشركات: محاسبة وERP، ومخازن ومبيعات، وتقارير مالية
 
-[Portfolio](https://burnmywallet.github.io/) · [Work](https://burnmywallet.github.io/work/) · [Email](mailto:ujarangel@gmail.com) · [WhatsApp](https://wa.me/201286187173)
+[الموقع](https://burnmywallet.github.io/) · [المشاريع](https://burnmywallet.github.io/work/) · [البريد](mailto:ujarangel@gmail.com) · [واتساب](https://wa.me/201286187173)
 
 ![Python](https://img.shields.io/badge/Python-FastAPI-3776AB?style=flat-square&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-SQLAlchemy_2-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-TypeScript-149ECA?style=flat-square&logo=react&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 </div>
 
 ---
 
-## نبذة
+### المشروع الحالي: دفتر كلاود · Daftar Cloud
 
-مهندس برمجيات. أبني أنظمة إدارة الشركات: مخازن ومبيعات، ودورة مستندية، وتقارير مالية.
+منصة محاسبة وERP سحابية متعددة الشركات، أبنيها بالكامل: محرك ترحيل واحد تحت كل الوحدات، ودليل حسابات ومراكز تكلفة، وسلسلة بيع وسلسلة شراء كاملتين، وخزنة وشيكات مؤجلة، ومخزون، وكشوف حساب وتقارير بمقارنات ومؤشرات أداء، وترقيم مستندات عند الترحيل.
 
-## ما أبنيه
+قيد التطوير الآن. [صفحة المشروع](https://burnmywallet.github.io/work/daftar-cloud/)
 
-- **Logistox** — نظام مخازن ومبيعات بـ Python وFastAPI على MySQL: 194 نقطة API، 31 جدول، 25 تقرير PDF وExcel، صلاحيات وسجل تغييرات. [صفحة المشروع](https://burnmywallet.github.io/work/logistox/)
-- **Stock-Movement** — نظام مخازن ومستودعات بـPHP على MySQL: 28 جدول، مستودعات متعددة وتحويلات، استلام وصرف ومرتجعات، جرد وتسويات، صلاحيات وسجل تدقيق. [صفحة المشروع](https://burnmywallet.github.io/work/stock-movement/)
-- **Dar Analytics** — نظام إدارة معمل تحاليل بـPHP على MySQL: 34 صفحة إدارة، 8 نقاط API للإشعارات، أدوار وصلاحيات، وتقارير PDF عربية بـTFPDF. [صفحة المشروع](https://burnmywallet.github.io/work/dar-analytics/)
+### أنظمة بنيتها
 
-## طريقة الشغل
+- **Logistox** — مخازن ومبيعات بـPython وFastAPI على MySQL: 194 نقطة API، و31 جدولًا، و25 تقرير PDF وExcel. [الصفحة](https://burnmywallet.github.io/work/logistox/)
+- **Stock-Movement** — مخازن ومستودعات بـPHP على MySQL: مستودعات متعددة وتحويلات، واستلام وصرف ومرتجعات، وجرد. [الصفحة](https://burnmywallet.github.io/work/stock-movement/)
+- **Dar Analytics** — إدارة معمل تحاليل بـPHP على MySQL: 34 صفحة إدارة، وأدوار وصلاحيات، وتقارير PDF عربية. [الصفحة](https://burnmywallet.github.io/work/dar-analytics/)
 
-- أبدأ من البيانات التي تعمل عليها الشركة فعليًا، ثم أبني الواجهة والتقارير.
-- الصلاحيات وسجل التغييرات جزء من التصميم، وليست إضافة لاحقة.
-- التقارير تُستخرج من قاعدة البيانات نفسها، فلا توجد نسخ متفرقة من الرقم ذاته.
+### الستاك
 
-## الستاك
-
-Python · FastAPI · MySQL · PHP · JavaScript · HTML/CSS · REST APIs · PDF وExcel
+Python · FastAPI · SQLAlchemy 2 · PostgreSQL · React · TypeScript · PHP · MySQL · REST APIs
 
 ---
 
-## About
+## English
 
-Software engineer. I build the systems companies run on: inventory and sales, the documentary cycle, and financial reporting.
+I am a software engineer. I build the systems companies run on: accounting and ERP, inventory and sales, and financial reporting.
 
-## What I'm building
+**Current flagship: Daftar Cloud** — a multi-tenant cloud accounting and ERP platform, built end to end: one posting engine under every module, a chart of accounts and cost centres, full sales and purchase chains, treasury with post-dated cheques, inventory, customer and supplier statements, reports with period comparisons and KPIs, and document numbering at posting. In active development. [Project page](https://burnmywallet.github.io/work/daftar-cloud/)
 
-- **Logistox** — inventory and sales system in Python and FastAPI on MySQL: 194 API endpoints, 31 tables, 25 PDF and Excel reports, permissions and an audit log. [Project page](https://burnmywallet.github.io/work/logistox/)
-- **Stock-Movement** — a warehouse and inventory system in PHP on MySQL: 28 tables, multiple warehouses and transfers, receipts, issues and returns, stocktaking and adjustments, permissions and an audit log. [Project page](https://burnmywallet.github.io/work/stock-movement/)
-- **Dar Analytics** — a lab management system in PHP on MySQL: 34 admin pages, 8 notification API endpoints, roles and permissions, and Arabic PDF reports with TFPDF. [Project page](https://burnmywallet.github.io/work/dar-analytics/)
+**Earlier systems:** [Logistox](https://burnmywallet.github.io/work/logistox/) (inventory and sales, Python and FastAPI on MySQL) · [Stock-Movement](https://burnmywallet.github.io/work/stock-movement/) (warehouses and inventory, PHP on MySQL) · [Dar Analytics](https://burnmywallet.github.io/work/dar-analytics/) (lab management, PHP on MySQL)
 
-## How I work
-
-- I start from the data the company actually uses, then the interface and the reports.
-- Permissions and audit logging are part of the design, not a later addition.
-- Reports come out of the database itself, so there are no separate copies of the same figure.
-
-## Stack
-
-Python · FastAPI · MySQL · PHP · JavaScript · HTML/CSS · REST APIs · PDF and Excel
+**Stack:** Python · FastAPI · SQLAlchemy 2 · PostgreSQL · React · TypeScript · PHP · MySQL · REST APIs
 
 ---
 
-### التواصل · Contact
+<div align="center">
 
-- واتساب · WhatsApp: [+20 128 618 7173](https://wa.me/201286187173)
-- إيميل · Email: [ujarangel@gmail.com](mailto:ujarangel@gmail.com)
-- الموقع · Site: [burnmywallet.github.io](https://burnmywallet.github.io/)
+[الموقع · Site](https://burnmywallet.github.io/) · [البريد · Email](mailto:ujarangel@gmail.com) · [واتساب · WhatsApp](https://wa.me/201286187173)
+
+</div>
