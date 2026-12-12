@@ -4,7 +4,7 @@
 
 **Software engineer** · inventory and sales systems, and financial reporting
 
-[Portfolio](https://burnmywallet.github.io/) · [Email](mailto:ujarangel@gmail.com) · [WhatsApp](https://wa.me/201286187173)
+[Portfolio](https://burnmywallet.github.io/) · [Work](https://burnmywallet.github.io/work/) · [Email](mailto:ujarangel@gmail.com) · [WhatsApp](https://wa.me/201286187173)
 
 ![Python](https://img.shields.io/badge/Python-FastAPI-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -21,9 +21,9 @@
 
 ## ما أبنيه
 
-- **Logistox** — نظام مخازن ومبيعات بـ Python وFastAPI على MySQL: 194 نقطة API، 31 جدول، 25 تقرير PDF وExcel، صلاحيات وسجل تغييرات.
-- **Stock-Movement** — نظام مخازن ومستودعات بـPHP على MySQL: 28 جدول، مستودعات متعددة وتحويلات، استلام وصرف ومرتجعات، جرد وتسويات، صلاحيات وسجل تدقيق.
-- **Dar Analytics** — نظام إدارة معمل تحاليل بـPHP على MySQL: 34 صفحة إدارة، 8 نقاط API للإشعارات، أدوار وصلاحيات، وتقارير PDF عربية بـTFPDF.
+- **Logistox** — نظام مخازن ومبيعات بـ Python وFastAPI على MySQL: 194 نقطة API، 31 جدول، 25 تقرير PDF وExcel، صلاحيات وسجل تغييرات. [صفحة المشروع](https://burnmywallet.github.io/work/logistox/)
+- **Stock-Movement** — نظام مخازن ومستودعات بـPHP على MySQL: 28 جدول، مستودعات متعددة وتحويلات، استلام وصرف ومرتجعات، جرد وتسويات، صلاحيات وسجل تدقيق. [صفحة المشروع](https://burnmywallet.github.io/work/stock-movement/)
+- **Dar Analytics** — نظام إدارة معمل تحاليل بـPHP على MySQL: 34 صفحة إدارة، 8 نقاط API للإشعارات، أدوار وصلاحيات، وتقارير PDF عربية بـTFPDF. [صفحة المشروع](https://burnmywallet.github.io/work/dar-analytics/)
 
 ## طريقة الشغل
 
@@ -43,9 +43,9 @@ Software engineer. I build the systems companies run on: inventory and sales, th
 
 ## What I'm building
 
-- **Logistox** — inventory and sales system in Python and FastAPI on MySQL: 194 API endpoints, 31 tables, 25 PDF and Excel reports, permissions and an audit log.
-- **Stock-Movement** — a warehouse and inventory system in PHP on MySQL: 28 tables, multiple warehouses and transfers, receipts, issues and returns, stocktaking and adjustments, permissions and an audit log.
-- **Dar Analytics** — a lab management system in PHP on MySQL: 34 admin pages, 8 notification API endpoints, roles and permissions, and Arabic PDF reports with TFPDF.
+- **Logistox** — inventory and sales system in Python and FastAPI on MySQL: 194 API endpoints, 31 tables, 25 PDF and Excel reports, permissions and an audit log. [Project page](https://burnmywallet.github.io/work/logistox/)
+- **Stock-Movement** — a warehouse and inventory system in PHP on MySQL: 28 tables, multiple warehouses and transfers, receipts, issues and returns, stocktaking and adjustments, permissions and an audit log. [Project page](https://burnmywallet.github.io/work/stock-movement/)
+- **Dar Analytics** — a lab management system in PHP on MySQL: 34 admin pages, 8 notification API endpoints, roles and permissions, and Arabic PDF reports with TFPDF. [Project page](https://burnmywallet.github.io/work/dar-analytics/)
 
 ## How I work
 
